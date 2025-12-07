@@ -108,10 +108,6 @@ declare global {
       };
       maxNumberOfWebWorkers?: number;
       acceptHeader?: string[];
-      investigationalUseDialog?: {
-        option: 'always' | 'never' | 'configure';
-        days?: number;
-      };
       groupEnabledModesFirst?: boolean;
       measurementTrackingMode?: 'standard' | 'simplified' | 'none';
       disableConfirmationPrompts?: boolean;
